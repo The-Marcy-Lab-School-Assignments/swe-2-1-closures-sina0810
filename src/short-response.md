@@ -19,6 +19,12 @@ What are the core principles of encapsulation in object-oriented programming?
 
 Your response here...
 
+
+- The core principles of encapsulation in object-oriented programming is to make the (variable, properties) private. 
+- So, it could be hidden from outside but still functions in the program.
+- It also keeps the code more organized and helps readability.
+- We can make changes and updates a lot easier without messing the program up.
+- It's also useful for avoiding bugs, by limiting what other functions can access.
 ---
 
 ## Question 2
@@ -41,6 +47,14 @@ First, define what a **closure** is in your own words and then explain how this 
 
 Your response here...
 
+ - A **closure** is a function that can remember where a variable has been declared in the function.
+- It can also keep the data private inside of the function.
+
+*In the example above:*
+
+- We have a variable called **multiplyNumsBy** and it has two parameters that hold a value.
+- Then we have a callback function **.map()** that returns our earlier function that had been used inside of the **.map()** callback function.
+- Which means we have a function inside of another function.
 ---
 
 ## Question 3
